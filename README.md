@@ -8,4 +8,4 @@ Open it here: https://luddekuddebris.github.io/core-workouts-app/
 - On an iPhone: open the address in Safari, tap Share, then Add to Home Screen. After the first visit it also opens without internet.
 - It gives general exercise advice, not medical advice.
 
-The files here are built automatically. 3D character: Universal Base Characters by Quaternius (CC0). 3D engine: three.js (MIT, `three-LICENSE.txt`). Font: Barlow (SIL Open Font License, `Barlow-OFL.txt`).
+The files here are built automatically. 3D character: Universal Base Characters by Quaternius (CC0). 3D engine: three.js (MIT, `three-LICENSE.txt`). Font: Barlow (SIL Open Font License, `Barlow-OFL.txt`). The voice is made by AI: Chatterbox by Resemble AI (MIT).
